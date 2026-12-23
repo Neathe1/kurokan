@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>黒館 — KUROKAN</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="cabinet">
+    <div id="bezel">
+      <div id="bezel-label">KUROKAN</div>
+      <div id="stage">
+      <canvas id="view"></canvas>
+      <canvas id="hud"></canvas>
+
+      <div id="overlay-title" class="overlay visible">
+        <p class="eyebrow">ARCADE RAIL SHOOTER</p>
+        <h1>黒館</h1>
+        <p class="sub">KUROKAN</p>
+        <p class="lead">自動で進む洋館を、照準だけで生き抜け。</p>
+        <ul class="controls">
+          <li><span>照準</span>マウス移動</li>
+          <li><span>射撃</span>クリック</li>
+          <li><span>弾薬</span>無限</li>
+        </ul>
+        <button id="btn-start" type="button">侵入する</button>
+        <p class="hint">マウスを動かすとポインタが出ます　／　クリックで開始</p>
+      </div>
+
+      <div id="overlay-pause" class="overlay">
+        <h2>一時停止</h2>
+        <p>クリックで再開</p>
+      </div>
+
+      <div id="overlay-end" class="overlay">
+        <p class="eyebrow" id="end-eyebrow">RESULT</p>
+        <h2 id="end-title">GAME OVER</h2>
+        <p id="end-copy"></p>
+        <dl class="stats">
+          <div><dt>SCORE</dt><dd id="end-score">0</dd></div>
+          <div><dt>撃破</dt><dd id="end-kills">0</dd></div>
+          <div><dt>命中率</dt><dd id="end-acc">0%</dd></div>
+          <div><dt>RANK</dt><dd id="end-rank">D</dd></div>
+        </dl>
+        <button id="btn-retry" type="button">もう一度</button>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
